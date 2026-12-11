@@ -20,6 +20,7 @@ PUB_RE = re.compile(
 AUTHORS_RE = re.compile(r'<span class="authors">(.*?)</span>', re.DOTALL)
 CONF_RE = re.compile(r'<span class="conf">(.*?)</span>', re.DOTALL)
 LINK_RE = re.compile(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', re.DOTALL)
+TITLE_LINK_LABEL_RE = re.compile(r'\bdata-publication-link="([^"]+)"')
 TAG_RE = re.compile(r"<[^>]+>")
 
 
@@ -49,6 +50,10 @@ def main() -> None:
         if len(links_html) == 2:
             for url, label in LINK_RE.findall(links_html[1]):
                 links[clean(label).lower()] = url
+        title_link = LINK_RE.search(title_html)
+        title_link_label = TITLE_LINK_LABEL_RE.search(title_html)
+        if title_link and title_link_label:
+            links[title_link_label.group(1).lower()] = title_link.group(1)
 
         publications.append(
             {

@@ -7,7 +7,7 @@ permalink:  /bookshelf/
 <style type="text/css">
     strong {
         color: #3498db;
-        font-weight: 400;
+        font-weight: inherit;
     }
     blockquote {
         padding: 0px 23px;
