@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<article class="post">
+<article class="post{% if page.page_class %} {{ page.page_class }}{% endif %}">
     <div class="row">
         <div class="col-xs-12">
             <h1 class="content">{{page.title}}</h1>

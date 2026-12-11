@@ -2,6 +2,7 @@
 layout:     page
 title:      Generative Art
 permalink:  /art/
+page_class: art-page
 ---
 
 I find the physical world fascinating, and my art comes from the impulse to mimic
@@ -13,7 +14,42 @@ collaborate, [get in touch](https://twitter.com/abhshkdz). I’d love that.
 
 I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genuary2022%20from%3Aabhshkdz&src=typed_query).
 
-### Aragnation <span style="color:var(--muted);">(on [ArtBlocks](https://www.artblocks.io/collections/presents/projects/0x99a9b7c1116f9ceeb1652de04d5969cce509b069/401))</span>
+## Tatters
+
+<div class="row">
+    <div class="col-xs-12">
+        <p>
+            <img src="/img/art/tatters/3.jpg">
+        </p>
+    </div>
+    <div class="col-xs-12">
+        <p>
+            <img src="/img/art/tatters/4.jpg">
+        </p>
+    </div>
+    <div class="col-xs-12">
+        <p>
+            <img src="/img/art/tatters/5.jpg">
+        </p>
+    </div>
+    <div class="col-xs-12">
+        <p>
+            <img src="/img/art/tatters/6.jpg">
+        </p>
+    </div>
+</div>
+
+## Dunes
+
+<div class="row">
+    <div class="col-xs-12">
+        <p>
+            <img src="/img/art/dunes/4.jpg">
+        </p>
+    </div>
+</div>
+
+## Aragnation <span class="art-platform">(on [ArtBlocks](https://www.artblocks.io/collections/presents/projects/0x99a9b7c1116f9ceeb1652de04d5969cce509b069/401))</span>
 
 <div class="row">
     <div class="col-sm-6 col-xs-12">
@@ -28,7 +64,7 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
     </div>
 </div>
 
-### Waves
+## Waves
 
 <div class="row">
     <div class="col-xs-12 col-sm-6">
@@ -58,42 +94,7 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
     </div> -->
 </div>
 
-### Tatters
-
-<div class="row">
-    <div class="col-xs-12">
-        <p>
-            <img src="/img/art/tatters/3.jpg">
-        </p>
-    </div>
-    <div class="col-xs-12">
-        <p>
-            <img src="/img/art/tatters/4.jpg">
-        </p>
-    </div>
-    <div class="col-xs-12">
-        <p>
-            <img src="/img/art/tatters/5.jpg">
-        </p>
-    </div>
-    <div class="col-xs-12">
-        <p>
-            <img src="/img/art/tatters/6.jpg">
-        </p>
-    </div>
-</div>
-
-### Dunes
-
-<div class="row">
-    <div class="col-xs-12">
-        <p>
-            <img src="/img/art/dunes/4.jpg">
-        </p>
-    </div>
-</div>
-
-### Towers <span style="color:var(--muted);">(on [fxhash](https://www.fxhash.xyz/generative/4228))</span>
+## Towers <span class="art-platform">(on [fxhash](https://www.fxhash.xyz/generative/4228))</span>
 
 <div class="row">
     <div class="col-sm-6 col-xs-12">
@@ -123,7 +124,7 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
     </div>
 </div>
 
-### Sea of Shapes
+## Sea of Shapes
 
 <div class="row">
     <div class="col-xs-12">
