@@ -141,6 +141,7 @@ h1.content:empty{display:none;}
 }
 
 .post-content p{margin:0 0 16px;color:#222;}
+.post-content [data-justified]{white-space:nowrap;font-variant-ligatures:none;}
 .post-content ul,.post-content ol{margin:0 0 16px;padding-left:20px;}
 .post-content li{margin-bottom:6px;}
 .post-content a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--hair);}
