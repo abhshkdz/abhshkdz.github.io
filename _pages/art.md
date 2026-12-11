@@ -1,6 +1,11 @@
 ---
 layout:     page
 title:      Generative Art
+meta_title: "Generative Art · Abhishek Das"
+description: "Generative art by Abhishek Das, made with p5.js and inspired by torn cloth, sand dunes, ink on paper, and waves on water."
+logo:       /img/art/tatters/3.jpg
+image_alt:  "Tatters, a generative artwork by Abhishek Das"
+twitter_card: summary
 permalink:  /art/
 page_class: art-page
 ---

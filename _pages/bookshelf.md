@@ -1,6 +1,10 @@
 ---
 layout:     page
 title:      Bookshelf
+meta_title: "Bookshelf · Abhishek Das"
+description: "Books Abhishek Das recommends, with notes on selected titles and highlights for books that expanded his thinking."
+image_alt:  "Portrait of Abhishek Das"
+twitter_card: summary
 permalink:  /bookshelf/
 page_class: bookshelf-page
 ---
