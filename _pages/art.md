@@ -13,7 +13,7 @@ collaborate, [get in touch](https://twitter.com/abhshkdz). I’d love that.
 
 I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genuary2022%20from%3Aabhshkdz&src=typed_query).
 
-### Aragnation <span style="font-size:0.6em;color:#AAA;">(on [ArtBlocks](https://www.artblocks.io/collections/presents/projects/0x99a9b7c1116f9ceeb1652de04d5969cce509b069/401))</span>
+### Aragnation <span style="color:var(--muted);">(on [ArtBlocks](https://www.artblocks.io/collections/presents/projects/0x99a9b7c1116f9ceeb1652de04d5969cce509b069/401))</span>
 
 <div class="row">
     <div class="col-sm-6 col-xs-12">
@@ -93,7 +93,7 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
     </div>
 </div>
 
-### Towers <span style="font-size:0.6em;color:#AAA;">(on [fxhash](https://www.fxhash.xyz/generative/4228))</span>
+### Towers <span style="color:var(--muted);">(on [fxhash](https://www.fxhash.xyz/generative/4228))</span>
 
 <div class="row">
     <div class="col-sm-6 col-xs-12">

@@ -92,7 +92,10 @@ async function justifyProse() {
         }
     });
 
-    for (const paragraph of document.querySelectorAll('.post-content > p:not([class]), .post-content > p.pub-intro')) {
+    const paragraphs = document.querySelectorAll(
+        ':is(.post-content, .section-body) > :is(p:not([class]), p.pub-intro)'
+    );
+    for (const paragraph of paragraphs) {
         if (paragraph.querySelector(':not(a, b, strong, i, em)')) continue;
         const render = prepareParagraph(paragraph);
         if (!render) continue;

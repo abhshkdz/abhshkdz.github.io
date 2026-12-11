@@ -51,41 +51,38 @@ permalink:  /
 <hr>
 {% endcomment %}
 
-# Bio
+<section class="home-section" aria-labelledby="bio" markdown="1">
+<h2 id="bio">Bio</h2>
+<div class="section-body" markdown="1">
 
-I'm the Co-CEO and Co-Founder of [Yutori](https://yutori.com).
-Almost everything in computing has been reinvented in the last thirty years, except how we
-interact with the web. It’s still frustratingly manual -- endless clicking, scrolling, filling
-forms, fighting popups and ads. At Yutori, we're building frontier computer-use agents (see
-[Navigator](https://yutori.com/blog/introducing-n2)) that can reliably act on your behalf, on the
-web and beyond.
+I’m the Co-CEO and Co-Founder of [Yutori](https://yutori.com). We build frontier computer-use agents
+(see [Navigator](https://yutori.com/blog/introducing-n2)) that can reliably act on your behalf, on the long tail of the web and beyond.
 
-During my PhD at Georgia Tech (2016–2020), I did some of the earliest work on agents that
-can [<i>see</i>, <i>talk</i>, and <i>act</i>][thesis-pdf], e.g.
-[visual chatbots](//arxiv.org/abs/1611.08669)
-[trained with deep reinforcement learning](//arxiv.org/abs/1703.06585),
-[embodied agents that navigate and answer questions](https://embodiedqa.org/), and
-[attention-based multi-agent communication](https://arxiv.org/abs/1810.11187). My labmates and I
-also developed [Grad-CAM](//arxiv.org/abs/1610.02391) ({% if site.data.scholar.gradcam %}{{ site.data.scholar.gradcam }}{% else %}40k+{% endif %} citations), a general method for
-interpreting neural networks. Along the way, I interned at FAIR, DeepMind, and Tesla Autopilot.
+During my PhD at Georgia Tech (2016–2020), I worked on building AI agents that
+can [<i>see</i>, <i>talk</i>, and <i>act</i>][thesis-pdf]. I worked on
+[visual chatbots](//arxiv.org/abs/1611.08669), [embodied agents](https://embodiedqa.org/),
+[multi-agent reinforcement learning](https://arxiv.org/abs/1810.11187), and co-developed
+[Grad-CAM](//arxiv.org/abs/1610.02391) ({% if site.data.scholar.gradcam %}{{ site.data.scholar.gradcam }}{% else %}50k+{% endif %} citations), a general method for interpreting neural networks.
+My thesis was a runner-up for the [AAAI/ACM SIGAI Doctoral Dissertation Award][aaai-dissertation-award] in 2020.
 
-My PhD thesis was a runner-up for the [2020 AAAI/ACM SIGAI Doctoral Dissertation Award][aaai-dissertation-award].
-
-I've also spent time at Fundamental AI Research (FAIR) at Meta, where I helped
-start the [Open Catalyst Project][ocp] (now [FAIR Chemistry](https://fair-chem.github.io/)) to accelerate electrocatalyst discovery.
-My teammates and I developed large datasets like [OC20](https://arxiv.org/abs/2010.09990) and
-[OC22](https://arxiv.org/abs/2206.08917), and state-of-the-art models like
+I’ve also worked at Fundamental AI Research (FAIR) at Meta (2020-2024), where I helped start the
+[Open Catalyst Project][ocp] (now [FAIR Chemistry](https://fair-chem.github.io/)) to accelerate catalyst discovery with AI.
+I was a core contributor to datasets like [OC20](https://arxiv.org/abs/2010.09990) and
+[OC22](https://arxiv.org/abs/2206.08917), and models like
 [GemNet-OC](https://arxiv.org/abs/2204.02782), [EquiformerV2](https://arxiv.org/abs/2306.12059), and
 [UMA](https://arxiv.org/abs/2506.23971),
-which [have sped up DFT calculations by over 2000x](https://www.nature.com/articles/s41524-023-01121-5).
+that [sped up DFT calculations by over 2000x](https://www.nature.com/articles/s41524-023-01121-5).
 
-I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][34],
+I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][34],
 [aipaygrad.es][aipaygrad.es], and [other things][22], and I occasionally dabble in
 [generative art](/art).
 
----
+</div>
+</section>
 
-# Talks and Interviews
+<section class="home-section" aria-labelledby="talks-and-interviews" markdown="1">
+<h2 id="talks-and-interviews">Talks and Interviews</h2>
+<div class="section-body" markdown="1">
 
 <div class="row">
     <div class="col-xs-6">
@@ -114,128 +111,130 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 <div class="row">
     <div class="col-xs-12">
         <div class="talkt">
-            <span class="talkdate">Aug 2026</span>
             <a target="_blank" href="https://open.spotify.com/episode/6DdB6UmgkyGQfdG9kuSE8p">
                 ThinkData: Building the AI Agents That Could Change the Internet
             </a>
+            <span class="talkdate">Aug 2026</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Jul 2026</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=j-rGKQCDPKo">
                 RAISE Summit 2026: The Agentic Web is Next
             </a>
+            <span class="talkdate">Jul 2026</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">May 2026</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=wRDk9_JoIic">
                 EO: The Problem with AI Agents No One is Talking About
             </a>
+            <span class="talkdate">May 2026</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Apr 2026</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=rZXUawHDGzE">
                 Startup Project: Push Notifications to Pull Systems
             </a>
+            <span class="talkdate">Apr 2026</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Apr 2026</span>
             <a target="_blank" href="https://open.spotify.com/episode/55zIMFpSCrkwW3FGrOwWFw">
                 BUILDERS: How Yutori landed enterprise contracts without a sales team
             </a>
+            <span class="talkdate">Apr 2026</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Apr 2026</span>
             <a target="_blank" href="https://youtu.be/i7N_-ctMQgI?t=2h23m35s">
                 TBPN: Building Web Agents That Act on Your Behalf
             </a>
+            <span class="talkdate">Apr 2026</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Dec 2025</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=TR4KskhnIFU">
                 focal podcast: Why Horizontal Beats Vertical in AI Agents
             </a>
+            <span class="talkdate">Dec 2025</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Oct 2025</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=R_nbbyZBB3k">
-                Singh in USA: Left Meta Research to Build a Startup (with Devi Parikh & Dhruv Batra)
+                Singh in USA: Left Meta Research to Build a Startup
             </a>
+            <span class="talkdate">Oct 2025</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Jul 2020</span>
             <a target="_blank" href="https://slideslive.com/38928261/probing-emergent-semantics-in-predictive-agents-via-question-answering">
-                ICML 2020: Probing Emergent Semantics in Predictive Agents via Question Answering
+                ICML 2020: Probing Emergent Semantics in Predictive Agents
             </a>
+            <span class="talkdate">Jul 2020</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Jun 2019</span>
             <a target="_blank" href="https://slideslive.com/38917625/tarmac-targeted-multiagent-communication">
-                ICML 2019 Imitation, Intent, and Interaction Workshop:
-                Targeted Multi-Agent Communication
+                ICML 2019: Targeted Multi-Agent Communication
             </a>
+            <span class="talkdate">Jun 2019</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Jun 2019</span>
             <a target="_blank" href="https://www.facebook.com/icml.imls/videos/444326646299556/">
                 ICML 2019 Oral: Targeted Multi-Agent Communication
             </a>
+            <span class="talkdate">Jun 2019</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Dec 2018</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=WxYBp3Xr_Nc">
-                Allen Institute for Artificial Intelligence: "Towards Agents that can See, Talk, and Act"
+                Allen Institute for Artificial Intelligence: "Agents that can See, Talk, and Act"
             </a>
+            <span class="talkdate">Dec 2018</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Oct 2018</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=xoHvho-YRgs&t=7330">
                 CoRL 2018 Spotlight: Neural Modular Control for Embodied Question Answering
             </a>
+            <span class="talkdate">Oct 2018</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Jun 2018</span>
             <a target="_blank" href="https://youtu.be/gz2VoDrvX-A?t=1h19m58s">
                 CVPR 2018 Oral: Embodied Question Answering
             </a>
+            <span class="talkdate">Jun 2018</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Mar 2018</span>
             <a target="_blank" href="http://on-demand.gputechconf.com/gtc/2018/video/S8582/">
                 NVIDIA GTC 2018
             </a>
+            <span class="talkdate">Mar 2018</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Oct 2017</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=R4hugGnNr7s">
                 ICCV 2017 Oral: Learning Cooperative Visual Dialog Agents with Deep RL
             </a>
+            <span class="talkdate">Oct 2017</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Jul 2017</span>
             <a target="_blank" href="https://youtu.be/KAlGWMJnWyc?t=26m56s">
                 Visual Question Answering Challenge Workshop, CVPR 2017
             </a>
+            <span class="talkdate">Jul 2017</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Jul 2017</span>
             <a target="_blank" href="https://www.youtube.com/watch?v=I9OlorMh7wU">
                 CVPR 2017 Spotlight: Visual Dialog
             </a>
+            <span class="talkdate">Jul 2017</span>
         </div>
         <div class="talkt">
-            <span class="talkdate">Jun 2016</span>
             <a target="_blank" href="http://techtalks.tv/talks/towards-transparent-visual-question-answering-systems/63026/">
                 Visualization for Deep Learning Workshop, ICML 2016
             </a>
+            <span class="talkdate">Jun 2016</span>
         </div>
     </div>
 </div>
-<hr>
+</div>
+</section>
 
-# Publications
+<section class="home-section" aria-labelledby="publications" markdown="1">
+<h2 id="publications">Publications</h2>
+<div class="section-body" markdown="1">
 
 <p class="pub-intro">
-{% if site.data.scholar.citations %}My papers have been cited {{ site.data.scholar.citations }} times. {% endif %}See <a target="_blank" href="https://scholar.google.com/citations?user=t6exkOAAAAAJ">Google Scholar</a> for an up-to-date list.
+{% if site.data.scholar.citations %}My papers have been cited {{ site.data.scholar.citations | remove: ',' | plus: 0 | divided_by: 1000 }}k+ times. {% endif %}See <a target="_blank" href="https://scholar.google.com/citations?user=t6exkOAAAAAJ">Google Scholar</a> for an up-to-date list.
 </p>
 
 <hr>
@@ -269,7 +268,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/dens.jpg"></div>
+<div class="pub-fig"><a class="pub-fig-preview" href="/img/ocp/dens.jpg" style="--preview-ratio:15 / 16" aria-label="View full DeNS diagram"><img src="/img/ocp/dens.jpg" alt="DeNS force encoding diagram" width="4733" height="1666"></a></div>
 </div>
 <hr>
 
@@ -359,7 +358,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 </div>
 <div class="pub-fig"><img src="/img/ocp/oc22.jpg"></div>
 </div>
-<div class="pressdiv pressdiv-wide">
+<div class="pressdiv">
     <a target="_blank" href="https://ai.facebook.com/blog/accelerating-renewable-energy-with-a-new-data-set-for-green-hydrogen-fuel/"><span class="press-logo"><img src="/img/logos/fair2.png"></span><span class="presslink">"... new dataset for green hydrogen fuel" by Janice, Siddharth, Ammar, Larry</span></a>
 </div>
 <hr>
@@ -414,6 +413,8 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 <hr>
 
 <a name="/taag"></a>
+<div class="pub">
+<div class="pub-body">
 <h2 class="pubt">Transfer learning using attentions across atomic systems with graph neural networks (TAAG)</h2>
 <p class="pubd">
     <span class="authors">Adeesh Kolluru, Nima Shoghi, Muhammed Shuaibi, Siddharth Goyal, Abhishek Das, C. Lawrence Zitnick, Zachary Ulissi</span>
@@ -423,6 +424,9 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
         <a target="_blank" href="https://github.com/Open-Catalyst-Project/ocp/tree/transfer_learning">Code</a>
     </span>
 </p>
+</div>
+<div class="pub-fig"><a class="pub-fig-preview" href="/img/ocp/taag.jpg" style="--preview-ratio:3 / 4" aria-label="View full TAAG diagram"><img src="/img/ocp/taag.jpg" alt="TAAG diagram showing how a pretrained graph neural network adapts to new atomic systems using attention" width="1734" height="781"></a></div>
+</div>
 <hr>
 
 <a name="/habitat-web"></a>
@@ -544,7 +548,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/dataset.png"></div>
+<div class="pub-fig"><img class="oc20-figure" src="/img/ocp/dataset.png" alt="Overview of the Open Catalyst 2020 dataset, showing catalyst surfaces, adsorbates, and applications"></div>
 </div>
 <hr>
 
@@ -562,7 +566,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 </div>
 <div class="pub-fig"><video autoplay loop muted playsinline src="/img/ocp/relaxation.mp4"></video></div>
 </div>
-<div class="pressdiv pressdiv-wide">
+<div class="pressdiv">
     <a target="_blank" href="https://ai.facebook.com/blog/facebook-and-carnegie-mellon-launch-the-open-catalyst-project-to-find-new-ways-to-store-renewable-energy"><span class="press-logo"><img src="/img/logos/fair2.png"></span><span class="presslink">"Facebook and Carnegie Mellon launch .. to ... store renewable energy" by Larry Zitnick</span></a>
     <a target="_blank" href="https://fortune.com/2020/10/14/facebook-ai-open-catalyst-dataset-chemistry-renewable-energy/"><span class="press-logo"><img src="/img/logos/fortune.jpg"></span><span class="presslink">"Facebook A.I. researchers push for a breakthrough in renewable energy storage" by Jeremy Kahn</span></a>
     <a target="_blank" href="https://engadget.com/facebook-deploys-its-ai-to-find-green-energy-storage-solutions-130041147.html"><span class="press-logo"><img src="/img/logos/engadget.png"></span><span class="presslink">"Facebook deploys its AI to find green energy storage solutions" by Andrew Tarantola</span></a>
@@ -608,14 +612,16 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 <hr>
 
 <a name="/phd-thesis-1"></a>
-<h2 class="pubt">Building agents that can see, talk, and act</h2>
+<h2 class="pubt"><a href="https://drive.google.com/file/d/11D27ZmxllBWbxOYSaBfSHaAI6s9Dav7B/view?usp=sharing" target="_blank" data-publication-link="PhD thesis">Building agents that can see, talk, and act (PhD thesis)</a></h2>
 <p class="pubd">
     <span class="authors">Abhishek Das</span>
-    <span class="conf">AAAI/ACM SIGAI Doctoral Dissertation Award, Runner-up</span>
-    <span class="conf">Georgia Tech Sigma Xi Best PhD Thesis Award</span>
-    <span class="conf">Georgia Tech College of Computing Dissertation Award</span>
-    <span class="links">
-        <a target="_blank" href="https://drive.google.com/file/d/11D27ZmxllBWbxOYSaBfSHaAI6s9Dav7B/view?usp=sharing">PhD Thesis</a>
+    <span class="dissertation-awards">
+        <strong>Dissertation awards</strong>
+        <span role="list">
+            <span role="listitem"><span class="conf"><a href="https://aaai.org/Awards/dissertation-award.php">AAAI/ACM SIGAI Doctoral Dissertation Award</a>, Runner-up</span></span>
+            <span role="listitem"><span class="conf"><a href="https://sigmaxi.gatech.edu/files/2021/03/2021-Sigma-Xi-Research-Award-Winners.final_.pdf">Georgia Tech Sigma Xi Best PhD Thesis Award</a></span></span>
+            <span role="listitem"><span class="conf"><a href="https://sites.gatech.edu/gtcomputingawards2021/graduate-student-awards/">Georgia Tech College of Computing Dissertation Award</a></span></span>
+        </span>
     </span>
 </p>
 <hr>
@@ -808,7 +814,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 </div>
 <div class="pub-fig"><img src="/img/eqa/teaser.jpg"></div>
 </div>
-<div class="pressdiv pressdiv-wide">
+<div class="pressdiv">
     <a target="_blank" href="https://mlatgt.blog/2018/02/26/embodied-question-answering/"><span class="press-logo"><img src="/img/logos/mlgt.png"></span><span class="presslink">"Embodied Question Answering" by Abhishek Das</span></a>
     <a target="_blank" href="https://code.facebook.com/posts/1622140391226436/"><span class="press-logo"><img src="/img/logos/fair2.png"></span><span class="presslink">"... a goal-driven approach to autonomous agents" by Dhruv Batra, Devi Parikh</span></a>
     <a target="_blank" href="https://www.technologyreview.com/s/611040/facebook-helped-create-an-ai-scavenger-hunt-that-could-lead-to-the-first-useful-home-robots/"><span class="press-logo"><img src="/img/logos/mittechreview.svg"></span><span class="presslink">"... an AI scavenger hunt that could lead to the first useful home robots" by Will Knight</span></a>
@@ -910,22 +916,23 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 </div>
 <div class="pub-fig"><img src="/img/vqa-hat/teaser.jpg"></div>
 </div>
-<div class="pressdiv pressdiv-wide">
-    <a target="_blank" href="http://nautil.us/issue/40/learning/is-artificial-intelligence-permanently-inscrutable"><span class="press-logo"><img src="/img/logos/nautilus.png"></span><span class="presslink">"Is Artificial Intelligence Permanently Inscrutable?" by Aaron Bornstein</span></a>
+<div class="pressdiv">
+    <a target="_blank" href="https://nautil.us/is-artificial-intelligence-permanently-inscrutable-236088"><span class="press-logo"><img src="/img/logos/nautilus.png"></span><span class="presslink">"Is Artificial Intelligence Permanently Inscrutable?" by Aaron Bornstein</span></a>
     <a target="_blank" href="http://www.theverge.com/2016/7/12/12158238/first-click-deep-learning-algorithmic-black-boxes"><span class="press-logo"><img src="/img/logos/theverge.png"></span><span class="presslink">"Deep learning is creating computer systems we don't fully understand" by James Vincent</span></a>
     <a target="_blank" href="https://www.newscientist.com/article/2095616-robot-eyes-and-humans-fix-on-different-things-to-decode-a-scene/"><span class="press-logo"><img src="/img/logos/newscientist.jpg"></span><span class="presslink">"Robot eyes and humans fix on different things to decode a scene" by Aviva Rutkin</span></a>
     <a target="_blank" href="http://www.techradar.com/news/world-of-tech/robots-and-humans-see-the-world-differently-but-we-don-t-know-why-1324165"><span class="press-logo"><img src="/img/logos/techradar.png"></span><span class="presslink">"Robots and humans see the world differently – but we don't know why" by Duncan Geere</span></a>
     <a target="_blank" href="https://www.technologyreview.com/s/601819/ai-is-learning-to-see-the-world-but-not-the-way-humans-do/"><span class="press-logo"><img src="/img/logos/mittechreview.svg"></span><span class="presslink">"AI Is Learning to See the World—But Not the Way Humans Do" by Jamie Condliffe</span></a>
 </div>
-<hr>
+</div>
+</section>
 
-<a name="/projects"></a>
-
-# Side projects
+<section id="/projects" class="home-section side-projects" aria-labelledby="side-projects" markdown="1">
+<h2 id="side-projects">Side projects</h2>
+<div class="section-body" markdown="1">
 
 <div class="row">
     <div class="col-sm-12">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="http://aipaygrad.es">aipaygrad.es</a></h2>
+        <h2 class="talkt"><a target="_blank" href="http://aipaygrad.es">aipaygrad.es</a></h2>
         <p class="talkd">
             aipaygrad.es provides statistics of industry job offers in Artificial Intelligence (AI).
             All data is anonymous, cross-verified against offer letters and will
@@ -934,7 +941,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
         </p>
     </div>
     <div class="col-sm-12">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="http://aideadlin.es">aideadlin.es</a></h2>
+        <h2 class="talkt"><a target="_blank" href="http://aideadlin.es">aideadlin.es</a></h2>
         <p class="talkd">
             aideadlin.es is a webpage to keep track of CV/NLP/ML/AI conference deadlines. It's hosted on GitHub, and countdowns are automatically updated via pull requests to the data file in the repo.
             <a target="_blank" href="http://aideadlin.es"><img style="margin-top: 10px;" src="/img/projects/ai-deadlines-1547012831.png"></a>
@@ -944,7 +951,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 
 <div class="row">
     <div class="col-sm-12">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="https://github.com/abhshkdz/neural-vqa-attention">neural-vqa-attention</a></h2>
+        <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/neural-vqa-attention">neural-vqa-attention</a></h2>
         <p class="talkd">
             Torch implementation of an attention-based visual question answering model (Yang et al., CVPR16).
             The model looks at an image, reads a question, and comes up with an answer to the question and a heatmap of where it looked in the image to answer it.
@@ -956,7 +963,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 
 <div class="row">
     <div class="col-sm-12">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="https://github.com/abhshkdz/neural-vqa">neural-vqa</a></h2>
+        <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/neural-vqa">neural-vqa</a></h2>
         <p class="talkd">
             neural-vqa is an efficient, GPU-based Torch implementation of the visual question answering model from the NIPS 2015 paper 'Exploring Models and Data for Image Question Answering' by Ren et al.
             <a target="_blank" href="https://github.com/abhshkdz/neural-vqa"><img src="/img/projects/neural-vqa.jpg"></a>
@@ -966,7 +973,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 
 <div class="row">
     <div class="col-sm-12">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="https://erdos.sdslabs.co">Erdős</a></h2>
+        <h2 class="talkt"><a target="_blank" href="https://erdos.sdslabs.co">Erdős</a></h2>
         <p class="talkd">
             Erdős by <a target="_blank" href="//sdslabs.co">SDSLabs</a> is a competitive math learning platform, similar in spirit to <a href="https://projecteuler.net/">Project Euler</a>, albeit more feature-packed (support for holding competitions, has a social layer) and prettier.
             <a target="_blank" href="https://erdos.sdslabs.co"><img style="margin-top:10px;" src="/img/projects/erdos.jpg"></a>
@@ -976,7 +983,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 
 <div class="row">
     <div class="col-sm-6">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="https://github.com/abhshkdz/graf">graf</a></h2>
+        <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/graf">graf</a></h2>
         <p class="talkd">
             graf plots pretty git contribution bar graphs in the terminal.
             <code>gem install graf</code> to install.
@@ -984,7 +991,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
         </p>
     </div>
     <div class="col-sm-6">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="https://github.com/abhshkdz/HackFlowy">HackFlowy</a></h2>
+        <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/HackFlowy">HackFlowy</a></h2>
         <p class="talkd">
             Clone of <a href="//workflowy.com">WorkFlowy.com</a>, a beautiful, list-based note-taking website that has a 500-item monthly limit on the free tier :-(. This project is an open-source clone of WorkFlowy. "Make lists. Not war." :-)
             <a target="_blank" href="https://github.com/abhshkdz/HackFlowy"><img style="margin-top:40px;" src="/img/projects/hackflowy.png"></a>
@@ -994,27 +1001,28 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 
 <div class="row">
     <div class="col-sm-6">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="https://github.com/abhshkdz/AirMaps">AirMaps</a></h2>
+        <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/AirMaps">AirMaps</a></h2>
         <p class="talkd">
             AirMaps was a fun hackathon project that lets users navigate through Google Earth with gestures and speech commands using a Kinect sensor. It was the <a target="_blank" href="https://blog.sdslabs.co/2014/02/code-fun-do">winning entry in Microsoft Code.Fun.Do</a>.
             <a target="_blank" href="https://github.com/abhshkdz/AirMaps"><img style="margin-top:10px;" src="/img/projects/airmaps.jpg"></a>
         </p>
     </div>
     <div class="col-sm-6">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="https://github.com/sdslabs/hackview">HackView</a></h2>
+        <h2 class="talkt"><a target="_blank" href="https://github.com/sdslabs/hackview">HackView</a></h2>
         <p class="talkd">
             Another fun hackathon-winning project built during Yahoo! HackU! 2012 that involves webRTC-based P2P video chat, and was faster than any other video chat provider (at the time, before Google launched Hangouts).
         </p>
     </div>
     <div class="col-sm-6">
-        <h2 class="talkt" style="font-weight:300;"><a target="_blank" href="https://github.com/abhshkdz/8tracks-downloader">8tracks-downloader</a></h2>
+        <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/8tracks-downloader">8tracks-downloader</a></h2>
         <p class="talkd">
             Ugly-looking, but super-effective bash script for downloading entire playlists from 8tracks. (Still works as of 10/2016).
         </p>
     </div>
 </div>
 
----
+</div>
+</section>
 
 [1]: //mlp.cc.gatech.edu
 [2]: https://dhruvbatra.com/
@@ -1095,7 +1103,7 @@ I got my Bachelor's at [IIT Roorkee][31]. On the side, I've built [aideadlin.es]
 [ocp-fortune]: https://fortune.com/2020/10/14/facebook-ai-open-catalyst-dataset-chemistry-renewable-energy/
 [ocp-venturebeat]: https://venturebeat.com/2020/10/14/facebook-and-carnegie-mellon-launch-project-to-discover-better-ways-to-store-renewable-energy/
 [aipaygrad.es]: https://aipaygrad.es
-[sigma-xi-thesis-award]: https://cpb-us-w2.wpmucdn.com/sites.gatech.edu/dist/0/283/files/2021/03/2021-Sigma-Xi-Research-Award-Winners.final_.pdf
+[sigma-xi-thesis-award]: https://sigmaxi.gatech.edu/files/2021/03/2021-Sigma-Xi-Research-Award-Winners.final_.pdf
 [coc-dissertation-award]: https://sites.gatech.edu/gtcomputingawards2021/graduate-student-awards/
 [thesis-pdf]: https://drive.google.com/file/d/11D27ZmxllBWbxOYSaBfSHaAI6s9Dav7B/view?usp=sharing
 [aaai-dissertation-award]: https://aaai.org/Awards/dissertation-award.php
