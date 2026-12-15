@@ -63,6 +63,9 @@
 
         <link rel="stylesheet" href="/css/bootstrap.min.css">
         <link rel="stylesheet" href="/css/site.css?v={{ site.time | date: '%s' }}">
+        {% if page.url == '/' %}
+        <script type="module" src="/js/paper-figures.js?v={{ site.time | date: '%s' }}"></script>
+        {% endif %}
         <script type="module" src="/js/justify-prose.js?v={{ site.time | date: '%s' }}"></script>
 
         <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png">
