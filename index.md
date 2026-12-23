@@ -87,24 +87,24 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
 <div class="row">
     <div class="col-xs-6">
         <p class="talkd">
-            <a target="_blank" href="https://www.youtube.com/watch?v=j-rGKQCDPKo"><img src="/img/talks/raise_summit_2026.jpg"></a>
+            <a target="_blank" href="https://www.youtube.com/watch?v=j-rGKQCDPKo"><img src="/img/talks/raise_summit_2026.jpg" width="1280" height="720"></a>
         </p>
     </div>
     <div class="col-xs-6">
         <p class="talkd">
-            <a target="_blank" href="https://www.youtube.com/watch?v=wRDk9_JoIic"><img src="/img/talks/eo_interview_2026.jpg"></a>
+            <a target="_blank" href="https://www.youtube.com/watch?v=wRDk9_JoIic"><img src="/img/talks/eo_interview_2026.jpg" width="1280" height="720"></a>
         </p>
     </div>
 </div>
 <div class="row">
     <div class="col-xs-6">
         <p class="talkd">
-            <a target="_blank" href="https://www.youtube.com/watch?v=TR4KskhnIFU"><img src="/img/talks/focal_interview_2025.jpg"></a>
+            <a target="_blank" href="https://www.youtube.com/watch?v=TR4KskhnIFU"><img src="/img/talks/focal_interview_2025.jpg" width="1280" height="720"></a>
         </p>
     </div>
     <div class="col-xs-6">
         <p class="talkd">
-            <a target="_blank" href="https://youtu.be/gz2VoDrvX-A?t=1h19m58s"><img src="/img/talks/embodiedqa_cvpr18_4.jpg"></a>
+            <a target="_blank" href="https://youtu.be/gz2VoDrvX-A?t=1h19m58s"><img src="/img/talks/embodiedqa_cvpr18_4.jpg" width="2000" height="954"></a>
         </p>
     </div>
 </div>
@@ -252,7 +252,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/uma.png"></div>
+<div class="pub-fig"><img loading="lazy" width="2665" height="1793" src="/img/ocp/uma.png"></div>
 </div>
 <hr>
 
@@ -268,7 +268,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><a class="pub-fig-preview" href="/img/ocp/dens.jpg" style="--preview-ratio:15 / 16" aria-label="View full DeNS diagram"><img src="/img/ocp/dens.jpg" alt="DeNS force encoding diagram" width="4733" height="1666"></a></div>
+<div class="pub-fig"><a class="pub-fig-preview" href="/img/ocp/dens.jpg" style="--preview-ratio:15 / 16" aria-label="View full DeNS diagram"><img loading="lazy" src="/img/ocp/dens.jpg" alt="DeNS force encoding diagram" width="4733" height="1666"></a></div>
 </div>
 <hr>
 
@@ -286,7 +286,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/odac23.jpeg"></div>
+<div class="pub-fig"><img loading="lazy" width="1700" height="1080" src="/img/ocp/odac23.jpeg"></div>
 </div>
 <hr>
 
@@ -303,7 +303,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/equiformer_v2.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="1827" height="1764" src="/img/ocp/equiformer_v2.jpg"></div>
 </div>
 <hr>
 
@@ -320,7 +320,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/adsorbml.png"></div>
+<div class="pub-fig"><img loading="lazy" width="1430" height="1130" src="/img/ocp/adsorbml.png"></div>
 </div>
 <hr>
 
@@ -338,7 +338,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/habitat/pirlnav.png"></div>
+<div class="pub-fig"><img loading="lazy" width="2212" height="1349" src="/img/habitat/pirlnav.png"></div>
 </div>
 <hr>
 
@@ -356,7 +356,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/oc22.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="1638" height="825" src="/img/ocp/oc22.jpg"></div>
 </div>
 <div class="pressdiv">
     <a target="_blank" href="https://ai.facebook.com/blog/accelerating-renewable-energy-with-a-new-data-set-for-green-hydrogen-fuel/"><span class="press-logo"><img src="/img/logos/fair2.png"></span><span class="presslink">"... new dataset for green hydrogen fuel" by Janice, Siddharth, Ammar, Larry</span></a>
@@ -376,7 +376,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/gemnet_oc.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="1379" height="511" src="/img/ocp/gemnet_oc.jpg"></div>
 </div>
 <hr>
 
@@ -393,7 +393,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/scn.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="3112" height="756" src="/img/ocp/scn.jpg"></div>
 </div>
 <hr>
 
@@ -408,7 +408,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/perspective.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="1433" height="337" src="/img/ocp/perspective.jpg"></div>
 </div>
 <hr>
 
@@ -425,7 +425,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><a class="pub-fig-preview" href="/img/ocp/taag.jpg" style="--preview-ratio:3 / 4" aria-label="View full TAAG diagram"><img src="/img/ocp/taag.jpg" alt="TAAG diagram showing how a pretrained graph neural network adapts to new atomic systems using attention" width="1734" height="781"></a></div>
+<div class="pub-fig"><a class="pub-fig-preview" href="/img/ocp/taag.jpg" style="--preview-ratio:3 / 4" aria-label="View full TAAG diagram"><img loading="lazy" src="/img/ocp/taag.jpg" alt="TAAG diagram showing how a pretrained graph neural network adapts to new atomic systems using attention" width="1734" height="781"></a></div>
 </div>
 <hr>
 
@@ -444,7 +444,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/habitat/habitat-web.gif"></div>
+<div class="pub-fig"><img loading="lazy" width="640" height="396" src="/img/habitat/habitat-web.gif"></div>
 </div>
 <hr>
 
@@ -461,7 +461,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/graph_parallel.png"></div>
+<div class="pub-fig"><img loading="lazy" width="2398" height="1472" src="/img/ocp/graph_parallel.png"></div>
 </div>
 <hr>
 
@@ -477,7 +477,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/spinconv.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="2151" height="1135" src="/img/ocp/spinconv.jpg"></div>
 </div>
 <hr>
 
@@ -493,7 +493,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/youdescribe/chi_ea_system.png"></div>
+<div class="pub-fig"><img loading="lazy" width="2385" height="1126" src="/img/youdescribe/chi_ea_system.png"></div>
 </div>
 <hr>
 
@@ -511,7 +511,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/habitat/habitat-objnav.png"></div>
+<div class="pub-fig"><img loading="lazy" width="800" height="305" src="/img/habitat/habitat-objnav.png"></div>
 </div>
 <hr>
 
@@ -529,7 +529,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ocp/forcenet.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="3095" height="895" src="/img/ocp/forcenet.jpg"></div>
 </div>
 <hr>
 
@@ -548,7 +548,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img class="oc20-figure" src="/img/ocp/dataset.png" alt="Overview of the Open Catalyst 2020 dataset, showing catalyst surfaces, adsorbates, and applications"></div>
+<div class="pub-fig"><img loading="lazy" width="827" height="308" class="oc20-figure" src="/img/ocp/dataset.png" alt="Overview of the Open Catalyst 2020 dataset, showing catalyst surfaces, adsorbates, and applications"></div>
 </div>
 <hr>
 
@@ -590,7 +590,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/habitat/habitat-pointnav-aux.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="1649" height="635" src="/img/habitat/habitat-pointnav-aux.jpg"></div>
 </div>
 <hr>
 
@@ -607,11 +607,12 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/visdial/visdial-bert.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="2118" height="1499" src="/img/visdial/visdial-bert.jpg"></div>
 </div>
 <hr>
 
 <a name="/phd-thesis-1"></a>
+<div class="pub-body">
 <h2 class="pubt"><a href="https://drive.google.com/file/d/11D27ZmxllBWbxOYSaBfSHaAI6s9Dav7B/view?usp=sharing" target="_blank" data-publication-link="PhD thesis">Building agents that can see, talk, and act (PhD thesis)</a></h2>
 <p class="pubd">
     <span class="authors">Abhishek Das</span>
@@ -624,6 +625,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
         </span>
     </span>
 </p>
+</div>
 <hr>
 
 <a name="/qa-probing"></a>
@@ -643,7 +645,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/qa-probing/qa-probing-teaser.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="3058" height="1572" src="/img/qa-probing/qa-probing-teaser.jpg"></div>
 </div>
 <hr>
 
@@ -661,7 +663,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/dancing-agents/dancing-agents-teaser.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="1460" height="1030" src="/img/dancing-agents/dancing-agents-teaser.jpg"></div>
 </div>
 <hr>
 
@@ -677,7 +679,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/ds-vic/teaser.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="3027" height="922" src="/img/ds-vic/teaser.jpg"></div>
 </div>
 <hr>
 
@@ -694,7 +696,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/visdial/visdial-rl-plus-plus.png"></div>
+<div class="pub-fig"><img loading="lazy" width="3283" height="1168" src="/img/visdial/visdial-rl-plus-plus.png"></div>
 </div>
 <hr>
 
@@ -712,8 +714,8 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
 </p>
 </div>
 <div class="pub-fig">
-<img src="/img/multi-agent-comm/model.jpg">
-<img src="/img/multi-agent-comm/shapes.gif">
+<img loading="lazy" width="1308" height="609" src="/img/multi-agent-comm/model.jpg">
+<img loading="lazy" width="1279" height="337" src="/img/multi-agent-comm/shapes.gif">
 </div>
 </div>
 <hr>
@@ -732,7 +734,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/eqa/eqa-mp3d.png"></div>
+<div class="pub-fig"><img loading="lazy" width="2616" height="636" src="/img/eqa/eqa-mp3d.png"></div>
 </div>
 <hr>
 
@@ -754,7 +756,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/avsd/avsd.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="2290" height="679" src="/img/avsd/avsd.jpg"></div>
 </div>
 <hr>
 
@@ -773,7 +775,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/avsd/avsd_icassp.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="1176" height="618" src="/img/avsd/avsd_icassp.jpg"></div>
 </div>
 <hr>
 
@@ -792,7 +794,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/eqa/eqa-modular.png"></div>
+<div class="pub-fig"><img loading="lazy" width="2062" height="560" src="/img/eqa/eqa-modular.png"></div>
 </div>
 
 <hr>
@@ -812,7 +814,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/eqa/teaser.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="930" height="736" src="/img/eqa/teaser.jpg"></div>
 </div>
 <div class="pressdiv">
     <a target="_blank" href="https://mlatgt.blog/2018/02/26/embodied-question-answering/"><span class="press-logo"><img src="/img/logos/mlgt.png"></span><span class="presslink">"Embodied Question Answering" by Abhishek Das</span></a>
@@ -833,7 +835,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/guesswhich/teaser.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="3485" height="1262" src="/img/guesswhich/teaser.jpg"></div>
 </div>
 
 <a name="/visdial-rl"></a>
@@ -853,7 +855,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/visdial/qbot_abot.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="3350" height="1086" src="/img/visdial/qbot_abot.jpg"></div>
 </div>
 
 <hr>
@@ -870,7 +872,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/grad-cam/teaser.png"></div>
+<div class="pub-fig"><img loading="lazy" width="1240" height="538" src="/img/grad-cam/teaser.png"></div>
 </div>
 
 <a name="/visdial"></a>
@@ -893,7 +895,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/visdial/teaser.png"></div>
+<div class="pub-fig"><img loading="lazy" width="2272" height="716" src="/img/visdial/teaser.png"></div>
 </div>
 
 <!-- <div id="vimeo-embed">
@@ -914,7 +916,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
     </span>
 </p>
 </div>
-<div class="pub-fig"><img src="/img/vqa-hat/teaser.jpg"></div>
+<div class="pub-fig"><img loading="lazy" width="1517" height="1112" src="/img/vqa-hat/teaser.jpg"></div>
 </div>
 <div class="pressdiv">
     <a target="_blank" href="https://nautil.us/is-artificial-intelligence-permanently-inscrutable-236088"><span class="press-logo"><img src="/img/logos/nautilus.png"></span><span class="presslink">"Is Artificial Intelligence Permanently Inscrutable?" by Aaron Bornstein</span></a>
@@ -937,14 +939,14 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
             aipaygrad.es provides statistics of industry job offers in Artificial Intelligence (AI).
             All data is anonymous, cross-verified against offer letters and will
             hopefully reduce information asymmetry.
-            <a target="_blank" href="http://aipaygrad.es"><img style="margin-top: 10px;" src="/img/projects/ai-paygrades.png"></a>
+            <a target="_blank" href="http://aipaygrad.es"><img loading="lazy" width="2928" height="1603" style="margin-top: 10px;" src="/img/projects/ai-paygrades.png"></a>
         </p>
     </div>
     <div class="col-sm-12">
         <h2 class="talkt"><a target="_blank" href="http://aideadlin.es">aideadlin.es</a></h2>
         <p class="talkd">
             aideadlin.es is a webpage to keep track of CV/NLP/ML/AI conference deadlines. It's hosted on GitHub, and countdowns are automatically updated via pull requests to the data file in the repo.
-            <a target="_blank" href="http://aideadlin.es"><img style="margin-top: 10px;" src="/img/projects/ai-deadlines-1547012831.png"></a>
+            <a target="_blank" href="http://aideadlin.es"><img loading="lazy" width="2130" height="1258" style="margin-top: 10px;" src="/img/projects/ai-deadlines-1547012831.png"></a>
         </p>
     </div>
 </div>
@@ -956,7 +958,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
             Torch implementation of an attention-based visual question answering model (Yang et al., CVPR16).
             The model looks at an image, reads a question, and comes up with an answer to the question and a heatmap of where it looked in the image to answer it.
             Some results <a href="https://computing.ece.vt.edu/~abhshkdz/neural-vqa-attention/figures/">here</a>.
-            <a target="_blank" href="https://github.com/abhshkdz/neural-vqa-attention"><img class="project-img" src="/img/projects/neural-vqa-attention.jpg"></a>
+            <a target="_blank" href="https://github.com/abhshkdz/neural-vqa-attention"><img loading="lazy" width="3592" height="1530" class="project-img" src="/img/projects/neural-vqa-attention.jpg"></a>
         </p>
     </div>
 </div>
@@ -966,7 +968,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
         <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/neural-vqa">neural-vqa</a></h2>
         <p class="talkd">
             neural-vqa is an efficient, GPU-based Torch implementation of the visual question answering model from the NIPS 2015 paper 'Exploring Models and Data for Image Question Answering' by Ren et al.
-            <a target="_blank" href="https://github.com/abhshkdz/neural-vqa"><img src="/img/projects/neural-vqa.jpg"></a>
+            <a target="_blank" href="https://github.com/abhshkdz/neural-vqa"><img loading="lazy" width="1600" height="620" src="/img/projects/neural-vqa.jpg"></a>
         </p>
     </div>
 </div>
@@ -976,7 +978,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
         <h2 class="talkt"><a target="_blank" href="https://erdos.sdslabs.co">Erdős</a></h2>
         <p class="talkd">
             Erdős by <a target="_blank" href="//sdslabs.co">SDSLabs</a> is a competitive math learning platform, similar in spirit to <a href="https://projecteuler.net/">Project Euler</a>, albeit more feature-packed (support for holding competitions, has a social layer) and prettier.
-            <a target="_blank" href="https://erdos.sdslabs.co"><img style="margin-top:10px;" src="/img/projects/erdos.jpg"></a>
+            <a target="_blank" href="https://erdos.sdslabs.co"><img loading="lazy" width="2458" height="1176" style="margin-top:10px;" src="/img/projects/erdos.jpg"></a>
         </p>
     </div>
 </div>
@@ -987,14 +989,14 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
         <p class="talkd">
             graf plots pretty git contribution bar graphs in the terminal.
             <code>gem install graf</code> to install.
-            <a target="_blank" href="https://github.com/abhshkdz/graf"><img style="margin-top:10px;" src="/img/projects/graf.gif"></a>
+            <a target="_blank" href="https://github.com/abhshkdz/graf"><img loading="lazy" width="960" height="536" style="margin-top:10px;" src="/img/projects/graf.gif"></a>
         </p>
     </div>
     <div class="col-sm-6">
         <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/HackFlowy">HackFlowy</a></h2>
         <p class="talkd">
             Clone of <a href="//workflowy.com">WorkFlowy.com</a>, a beautiful, list-based note-taking website that has a 500-item monthly limit on the free tier :-(. This project is an open-source clone of WorkFlowy. "Make lists. Not war." :-)
-            <a target="_blank" href="https://github.com/abhshkdz/HackFlowy"><img style="margin-top:40px;" src="/img/projects/hackflowy.png"></a>
+            <a target="_blank" href="https://github.com/abhshkdz/HackFlowy"><img loading="lazy" width="1236" height="356" style="margin-top:40px;" src="/img/projects/hackflowy.png"></a>
         </p>
     </div>
 </div>
@@ -1004,7 +1006,7 @@ I did my undergrad at [IIT Roorkee][31]. On the side, I've built [aideadlin.es][
         <h2 class="talkt"><a target="_blank" href="https://github.com/abhshkdz/AirMaps">AirMaps</a></h2>
         <p class="talkd">
             AirMaps was a fun hackathon project that lets users navigate through Google Earth with gestures and speech commands using a Kinect sensor. It was the <a target="_blank" href="https://blog.sdslabs.co/2014/02/code-fun-do">winning entry in Microsoft Code.Fun.Do</a>.
-            <a target="_blank" href="https://github.com/abhshkdz/AirMaps"><img style="margin-top:10px;" src="/img/projects/airmaps.jpg"></a>
+            <a target="_blank" href="https://github.com/abhshkdz/AirMaps"><img loading="lazy" width="3384" height="1863" style="margin-top:10px;" src="/img/projects/airmaps.jpg"></a>
         </p>
     </div>
     <div class="col-sm-6">

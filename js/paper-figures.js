@@ -29,11 +29,14 @@ function pan() {
 
 function showPreview(image) {
     timer = null;
+    // The lens needs the final coordinates even if the paper is still sliding in.
+    const paper = image.closest('.pub');
+    paper.getAnimations().find(animation => animation.animationName === 'block-in')?.finish();
     const rect = image.getBoundingClientRect();
     if (!image.naturalWidth || pointer.clientX < rect.left || pointer.clientX > rect.right ||
         pointer.clientY < rect.top || pointer.clientY > rect.bottom) return;
 
-    const text = image.closest('.pub').querySelector('.pub-body').getBoundingClientRect();
+    const text = paper.querySelector('.pub-body').getBoundingClientRect();
     const width = text.width;
     const height = Math.min(width * .82, innerHeight - 24);
     if (height <= 0 || text.left < rect.right) return;

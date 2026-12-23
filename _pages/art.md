@@ -24,22 +24,22 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
 <div class="row">
     <div class="col-xs-12">
         <p>
-            <img src="/img/art/tatters/3.jpg">
+            <img src="/img/art/tatters/3.jpg" width="4636" height="4636">
         </p>
     </div>
     <div class="col-xs-12">
         <p>
-            <img src="/img/art/tatters/4.jpg">
+            <img loading="lazy" src="/img/art/tatters/4.jpg" width="4947" height="4947">
         </p>
     </div>
     <div class="col-xs-12">
         <p>
-            <img src="/img/art/tatters/5.jpg">
+            <img loading="lazy" src="/img/art/tatters/5.jpg" width="3872" height="3872">
         </p>
     </div>
     <div class="col-xs-12">
         <p>
-            <img src="/img/art/tatters/6.jpg">
+            <img loading="lazy" src="/img/art/tatters/6.jpg" width="3872" height="3872">
         </p>
     </div>
 </div>
@@ -49,7 +49,7 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
 <div class="row">
     <div class="col-xs-12">
         <p>
-            <img src="/img/art/dunes/4.jpg">
+            <img loading="lazy" src="/img/art/dunes/4.jpg" width="4636" height="4636">
         </p>
     </div>
 </div>
@@ -59,12 +59,12 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
 <div class="row">
     <div class="col-sm-6 col-xs-12">
         <p>
-            <img src="/img/art/aragnation/12.avif">
+            <img loading="lazy" src="/img/art/aragnation/12.avif" width="1800" height="2400">
         </p>
     </div>
     <div class="col-sm-6 col-xs-12">
         <p>
-            <img src="/img/art/aragnation/22.avif">
+            <img loading="lazy" src="/img/art/aragnation/22.avif" width="1800" height="2400">
         </p>
     </div>
 </div>
@@ -74,12 +74,12 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
 <div class="row">
     <div class="col-xs-12 col-sm-6">
         <p>
-            <img src="/img/art/waves/3.jpg">
+            <img loading="lazy" src="/img/art/waves/3.jpg" width="2318" height="2318">
         </p>
     </div>
     <div class="col-xs-12 col-sm-6">
         <p>
-            <img src="/img/art/waves/4.jpg">
+            <img loading="lazy" src="/img/art/waves/4.jpg" width="4636" height="4636">
         </p>
     </div>
     <!-- <div class="col-xs-4">
@@ -104,27 +104,27 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
 <div class="row">
     <div class="col-sm-6 col-xs-12">
         <p>
-            <img src="/img/art/towers/towers11.jpg">
+            <img loading="lazy" src="/img/art/towers/towers11.jpg" width="1854" height="1854">
         </p>
     </div>
     <div class="col-sm-6 col-xs-12">
         <p>
-            <img src="/img/art/towers/towers12.jpg">
+            <img loading="lazy" src="/img/art/towers/towers12.jpg" width="1854" height="1854">
         </p>
     </div>
     <div class="col-xs-4">
         <p>
-            <img src="/img/art/towers/towers2.jpg">
+            <img loading="lazy" src="/img/art/towers/towers2.jpg" width="1854" height="1854">
         </p>
     </div>
     <div class="col-xs-4">
         <p>
-            <img src="/img/art/towers/towers.gif">
+            <img loading="lazy" src="/img/art/towers/towers.gif" width="962" height="962">
         </p>
     </div>
     <div class="col-xs-4">
         <p>
-            <img src="/img/art/towers/towers9.jpg">
+            <img loading="lazy" src="/img/art/towers/towers9.jpg" width="1978" height="1978">
         </p>
     </div>
 </div>
@@ -134,7 +134,7 @@ I also had a lot of fun with [#genuary2022](https://twitter.com/search?q=%23genu
 <div class="row">
     <div class="col-xs-12">
         <p>
-            <img src="/img/art/seaofshapes/3.jpg">
+            <img loading="lazy" src="/img/art/seaofshapes/3.jpg" width="4636" height="4636">
         </p>
     </div>
 </div>
