@@ -1,7 +1,33 @@
-// Run inline after the markup so there's no extra request before the first reveal.
-(function () {
+// Run in the head so even a partially downloaded page starts in the right state.
+(async function () {
     const motion = matchMedia('(prefers-reduced-motion: no-preference)');
-    if (!motion.matches || !('IntersectionObserver' in window)) return;
+    const animate = motion.matches && 'IntersectionObserver' in window;
+    const classes = document.documentElement.classList;
+    if (animate) {
+        classes.add('preparing-entrance');
+        // If the page is already being read, don't swap fonts or replay the entrance.
+        const skip = () => {
+            if (document.fonts?.status === 'loading') classes.replace('preparing-entrance', 'use-system-fonts');
+            else classes.remove('preparing-entrance');
+        };
+        setTimeout(skip, 1200);
+        document.addEventListener('focusin', skip, {once: true});
+        motion.addEventListener('change', skip, {once: true});
+    }
+
+    const prose = import("/js/justify-prose.js?v={{ site.time | date: '%s' }}").catch(() => null);
+    await new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, {once: true}));
+    // WebKit can hold fonts.ready until unrelated images and scripts finish.
+    // Wait only for the font subsets used by the text on this page.
+    const font = getComputedStyle(document.body).font;
+    const text = document.querySelector('.layout').textContent;
+    const [module] = await Promise.all([prose, document.fonts.load(font, text).catch(() => null)]);
+    if (animate && !classes.contains('preparing-entrance')) return;
+
+    // Prepare the lines and switch to per-block styles in one frame.
+    classes.remove('preparing-entrance');
+    module?.justifyProse();
+    if (!animate) return;
 
     // Animate one unit at a time. Keep a paper's figure and description together.
     const blocks = document.querySelectorAll(`

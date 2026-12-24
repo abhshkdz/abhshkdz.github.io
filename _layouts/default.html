@@ -61,13 +61,10 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
 
+        <link rel="modulepreload" href="/js/vendor/fast-justify/index.js">
         <link rel="stylesheet" href="/css/bootstrap.min.css">
         <style>{% include entrance.css %}</style>
         <link rel="stylesheet" href="/css/site.css?v={{ site.time | date: '%s' }}">
-        {% if page.url == '/' %}
-        <script type="module" src="/js/paper-figures.js?v={{ site.time | date: '%s' }}"></script>
-        {% endif %}
-        <script type="module" src="/js/justify-prose.js?v={{ site.time | date: '%s' }}"></script>
 
         <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png">
         <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
@@ -152,6 +149,7 @@
 
             gtag('config', 'G-VY0W5MQJ9Y');
         </script>
+        <script>{% include entrance.js %}</script>
     </head>
     <body{% if page.url == '/' %} class="home"{% endif %}>
         <div class="layout">
@@ -188,8 +186,6 @@
         </div>
 
         <script>
-        {% include entrance.js %}
-
         // Comma-separate publication links (commas outside <a>, so not underlined)
         (function(){
             Array.prototype.forEach.call(document.querySelectorAll('.pubd .links'), function(box){
@@ -246,5 +242,8 @@
             window.addEventListener('hashchange', updateCurrentLink);
         })();
         </script>
+        {% if page.url == '/' %}
+        <script async type="module" src="/js/paper-figures.js?v={{ site.time | date: '%s' }}"></script>
+        {% endif %}
     </body>
 </html>

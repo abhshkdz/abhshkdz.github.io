@@ -1,6 +1,7 @@
 @media screen and (prefers-reduced-motion:no-preference){
   /* Keep reloads and fragment navigation anchored at the final scroll position. */
   .site-header,:target{--entrance-rise:0px;}
+  .preparing-entrance .layout,
   [data-entrance="pending"]{opacity:0;}
   [data-entrance="playing"],[data-entrance="media"],canvas.p5Canvas{
     --entrance-scale:.75;

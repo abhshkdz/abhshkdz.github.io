@@ -50,7 +50,6 @@ function prepareParagraph(paragraph) {
         }
 
         // Split each text node at the chosen breaks without splitting its link or emphasis.
-        const entranceState = paragraph.dataset.entrance;
         let lineIndex = 0;
         for (const { node, text, start, end, style, wrapper } of parts) {
             const fragment = document.createDocumentFragment();
@@ -62,7 +61,7 @@ function prepareParagraph(paragraph) {
                 const piece = document.createElement('span');
                 piece.textContent = text.slice(position - start, pieceEnd - start);
                 // Give all fragments on the same line the same reveal time, including links.
-                if (entranceState) piece.style.setProperty('--line-start', prepared.starts[line.start] / offset);
+                piece.style.setProperty('--line-start', prepared.starts[line.start] / offset);
                 piece.style.wordSpacing = `${line.wordSpacing}px`;
                 piece.style.letterSpacing = `${style.letterSpacing + line.letterSpacing}px`;
                 fragment.append(piece);
@@ -76,8 +75,8 @@ function prepareParagraph(paragraph) {
             if (node.parentNode) node.replaceWith(wrapper);
         }
 
-        // Fonts can finish loading after the entrance has already started.
-        if (entranceState === 'playing') {
+        // A resize during the reveal should not restart the lines.
+        if (paragraph.dataset.entrance === 'playing') {
             const entrance = paragraph.getAnimations().find(a => a.animationName === 'block-in');
             if (entrance) paragraph.style.setProperty('--entrance-elapsed', entrance.currentTime + 'ms');
         }
@@ -86,10 +85,9 @@ function prepareParagraph(paragraph) {
     };
 }
 
-async function justifyProse() {
+export function justifyProse() {
     if (!canvas || !('letterSpacing' in canvas) || !('ResizeObserver' in window)) return;
 
-    await document.fonts.ready;
     const layouts = new Map();
     const observer = new ResizeObserver((entries) => {
         for (const { target, contentRect: { width } } of entries) {
@@ -107,9 +105,9 @@ async function justifyProse() {
         if (paragraph.querySelector(':not(a, b, strong, i, em)')) continue;
         const render = prepareParagraph(paragraph);
         if (!render) continue;
-        layouts.set(paragraph, { render });
+        const width = paragraph.getBoundingClientRect().width;
+        if (width > 0) render(width);
+        layouts.set(paragraph, { render, width });
         observer.observe(paragraph);
     }
 }
-
-justifyProse();
